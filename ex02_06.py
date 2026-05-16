@@ -1,13 +1,11 @@
-def build_matrix(rows, columns):
-    return [[row * column for column in range(columns)] for row in range(rows)]
+X = int(input("Nhap X: "))
+Y = int(input("Nhap Y: "))
 
+danh_sach = []
+for i in range(X):
+    hang = []
+    for j in range(Y):
+        hang.append(i * j)
+    danh_sach.append(hang)
 
-def main():
-    rows = int(input("Nhap X: "))
-    columns = int(input("Nhap Y: "))
-    print(build_matrix(rows, columns))
-
-
-if __name__ == "__main__":
-    main()
-
+print(danh_sach)

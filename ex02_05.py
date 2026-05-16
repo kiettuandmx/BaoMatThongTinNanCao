@@ -1,21 +1,11 @@
-STANDARD_HOURS = 44
-OVERTIME_RATE = 1.5
+so_gio_lam = float(input("Nhap so gio lam viec trong tuan: "))
+luong_moi_gio = float(input("Nhap luong theo gio: "))
 
+if so_gio_lam <= 44:
+    tien_luong = so_gio_lam * luong_moi_gio
+else:
+    gio_tieu_chuan = 44 * luong_moi_gio
+    gio_lam_them = (so_gio_lam - 44) * luong_moi_gio * 1.5
+    tien_luong = gio_tieu_chuan + gio_lam_them
 
-def calculate_weekly_salary(hours_worked, hourly_rate):
-    if hours_worked <= STANDARD_HOURS:
-        return hours_worked * hourly_rate
-    overtime_hours = hours_worked - STANDARD_HOURS
-    return (STANDARD_HOURS * hourly_rate) + (overtime_hours * hourly_rate * OVERTIME_RATE)
-
-
-def main():
-    hours_worked = float(input("Nhap so gio lam viec trong tuan: "))
-    hourly_rate = float(input("Nhap luong theo gio: "))
-    salary = calculate_weekly_salary(hours_worked, hourly_rate)
-    print(f"Tien luong thuc nhan: {salary:.2f}")
-
-
-if __name__ == "__main__":
-    main()
-
+print("Tien luong thuc nhan:", tien_luong)

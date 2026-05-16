@@ -1,11 +1,5 @@
-def filtered_numbers(start=2000, end=3200):
-    return [number for number in range(start, end + 1) if number % 7 == 0 and number % 5 != 0]
-
-
-def main():
-    print(",".join(str(number) for number in filtered_numbers()))
-
-
-if __name__ == "__main__":
-    main()
-
+danh_sach = []
+for i in range(2000, 3201):
+    if i % 7 == 0 and i % 5 != 0:
+        danh_sach.append(str(i))
+print(",".join(danh_sach))

@@ -1,7 +1,3 @@
-def main():
-    print("Hello BMTTNC")
-
-
-if __name__ == "__main__":
-    main()
-
+print("Hello World")
+print("Xin chao cac ban mình là Kiet")
+print("Hutech University")

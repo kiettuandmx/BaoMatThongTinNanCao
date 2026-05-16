@@ -1,22 +1,15 @@
-def is_prime(number):
-    if number < 2:
-        return False
-    divisor = 2
-    while divisor * divisor <= number:
-        if number % divisor == 0:
-            return False
-        divisor += 1
-    return True
+so = int(input("Nhap mot so nguyen: "))
+kiem_tra = True
 
+if so < 2:
+    kiem_tra = False
+else:
+    for i in range(2, so):
+        if so % i == 0:
+            kiem_tra = False
+            break
 
-def main():
-    number = int(input("Nhap mot so nguyen: "))
-    if is_prime(number):
-        print(f"{number} la so nguyen to.")
-    else:
-        print(f"{number} khong phai la so nguyen to.")
-
-
-if __name__ == "__main__":
-    main()
-
+if kiem_tra:
+    print(so, "la so nguyen to.")
+else:
+    print(so, "khong phai la so nguyen to.")
